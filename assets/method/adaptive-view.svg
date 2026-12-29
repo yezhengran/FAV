@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">FAV 的自适应视角观测</title>
+  <desc id="desc">左侧为视点筛选原理示意。环带上的绿色视点有无遮挡的视线，叉号处的视线受阻。右下角说明实机 035 未找到可行补拍视点，继续探索。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path fill="#466275" d="M0 0 10 5 0 10 2.5 5Z"/></marker>
+    <style>
+      text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;fill:#142f40;font-size:21px}
+      .title{font-size:34px;font-weight:bold}
+      .kicker{fill:#057565;font-size:18px;font-weight:bold;letter-spacing:2px}
+      .head{font-size:25px;font-weight:bold}
+      .small{font-size:18px;fill:#466275}
+      .green{fill:#056f61}
+      .blue{fill:#225daa}
+      .orange{fill:#a14c0b}
+      .card{stroke-width:1.5;fill:#fff;stroke:#c9d9e0}
+      .link{fill:none;stroke:#466275;stroke-width:2.5;marker-end:url(#arrow);stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect width="1200" height="720" rx="22" fill="#f5f8fa"/>
+  <text class="kicker" x="42" y="45">FAV   /   02    自适应视角观测</text>
+  <text class="title" x="40" y="96">从哪里能看清候选物？</text>
+  <text class="small" x="1160" y="91" text-anchor="end">俯视原理示意图   ·   非实测轨迹</text>
+  <rect x="40" y="133" width="555" height="544" rx="16" class="card"/>
+  <g transform="translate(312 385)">
+    <circle r="170" stroke-width="76" stroke="#dff3ef" fill="none"/>
+    <g stroke="#6bb9a9" stroke-width="2" stroke-dasharray="5 6" fill="none">
+      <circle r="132"/>
+      <circle r="208"/>
+    </g>
+    <g fill="#a1d9cc" opacity=".55">
+      <path d="M-170 0 -9 -43 -9 43Z"/>
+      <path d="M-109 130 -38 -21 29 32Z"/>
+      <path d="M85 147 -35 26 32 -13Z"/>
+    </g>
+    <path d="M-170 0H0L-109 130 M0 0 85 147" stroke="#087766" stroke-width="2.5" fill="none"/>
+    <path d="M147 -85 0 0" stroke="#bb530d" stroke-width="2.5" stroke-dasharray="7 6"/>
+    <rect x="58" y="-108" width="43" height="117" rx="5" fill="#294557"/>
+    <text x="80" y="36" class="small" text-anchor="middle">障碍物</text>
+    <g stroke="white" stroke-width="3" fill="#007762">
+      <circle cx="-170" cy="0" r="13"/><circle cx="-109" cy="130" r="13"/><circle cx="85" cy="147" r="13"/>
+    </g>
+    <g stroke="#b05014" stroke-width="6" stroke-linecap="round">
+      <path d="M138 -94 156 -76M156 -94 138 -76"/>
+    </g>
+    <path d="M0 -18 18 0 0 18 -18 0Z" stroke="#fff" stroke-width="3" fill="#225daa"/>
+    <text x="-3" y="-32" class="small blue" text-anchor="middle">候选物</text>
+    <text x="-15" y="-164" class="green" text-anchor="middle" style="font-weight:bold">观测距离环带</text>
+    <path d="M-202 82 -190 68 -175 68" fill="none" stroke="#356fb4" stroke-width="2"/>
+    <path d="M-183 119A218 218 0 0 1 -218 0" fill="none" stroke="#356fb4" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 8"/>
+    <text x="-165" y="75" class="small blue">备用短弧</text>
+  </g>
+  <g class="small">
+    <circle cx="98" cy="636" r="8" fill="#007762"/>
+    <text x="116" y="643" class="small">可选视点</text>
+    <path d="M257 629 271 643M271 629 257 643" stroke="#b05014" stroke-width="4" stroke-linecap="round"/>
+    <text x="283" y="643" class="small">视线受阻</text>
+    <path d="M418 636H455" fill="none" stroke="#356fb4" stroke-width="3" stroke-dasharray="6 5"/>
+    <text x="466" y="643" class="small">备用搜索</text>
+  </g>
+  <g>
+    <text class="head green" x="647" y="179">01　估计合适的观测距离</text>
+    <text x="647" y="221">结合候选物尺寸、相机高度、俯仰角和视场角，</text>
+    <text x="647" y="253">确定能拍全目标的距离范围。</text>
+    <text class="head green" x="647" y="313">02　检查视线与通行空间</text>
+    <text x="647" y="355">从环带中筛选无遮挡且可到达的视点。优先选</text>
+    <text x="647" y="387">2–3 个视点，必要时在最佳图附近改搜短弧。</text>
+    <text class="head green" x="647" y="447">03　补拍后更新记忆</text>
+    <text x="647" y="489">按物体 ID 合并新证据，从更新后的 Top 5 中</text>
+    <text x="647" y="521">选取 1–5 张裁剪图，交给 Qwen 联合核验。</text>
+  </g>
+  <rect x="626" y="560" width="534" height="117" rx="14" fill="#e4eefb"/>
+  <text class="blue" x="648" y="598" style="font-weight:bold">第 035 轮实测　·　没有可行的补拍视点</text>
+  <text x="648" y="631" style="font-size:19px">机器人保留候选，先向附近前沿移动。获得近距离</text>
+  <text x="648" y="658" style="font-size:19px">测量后，再规划到目标旁的可达观测点。</text>
+</svg>

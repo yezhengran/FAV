@@ -1,4 +1,14 @@
-# FAV · HM3Dv2 验证集实验记录
+# FAV · 实验记录
+
+## Tracer Mini 实机演示
+
+实机展示仅收录最新成功记录 **第 035 轮**。机器人从空白地图出发，自主找到盆栽并停车。RGB-D 估算车头距目标 55.9 厘米，现场确认到达。
+
+[三倍速视频](https://github.com/yezhengran/FAV/raw/refs/heads/tracer-mini-migration/assets/tracer-mini/FAV-035-navigation-3x.mp4) · [视频索引与实机图集](tracer-mini/README.md) · [占据地图](tracer-mini/FAV-035-occupancy.png) · [停车画面](tracer-mini/FAV-035-last-rgbd.png)
+
+方法图包含[系统架构](method/navigation.svg)、[自适应视角观测](method/adaptive-view.svg)和[语义记忆实测](tracer-mini/FAV-035-memory.svg)。
+
+## HM3Dv2 验证集
 
 **在 36 个场景的 1000 个回合中，FAV 成功 771 次，成功率为 77.10%。** 评测覆盖 6 类目标，全部采用图片序号协议 `image_order_v1`。2026 年 11 月 20 日（北京时间）完成整合验收。
 
@@ -6,7 +16,7 @@
 
 ![各类别导航结果，床的成功率最高，为 90.91%，盆栽最低，为 53.95%。](outcomes.svg)
 
-## 各类目标的表现
+### 各类目标的表现
 
 | 目标 | 成功 / 回合 | SR | SPL | SoftSPL | FP | 平均耗时 (s) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -20,13 +30,13 @@
 
 SR 为成功率，SPL 按路径长度加权，SoftSPL 还计入距离改善。各项总体均值按所有回合计算。FP 统计评测器标记为 `false positive` 的回合，单凭该标签无法判定哪次感知或决策出错。耗时包含环境重置、导航、模型调用及回合末的视频处理，受机器负载与网络延迟影响。
 
-## 第 737 回合的床目标
+### 第 737 回合的床目标
 
 ![第 737 回合的水平运动轨迹及四个关键时间点](episode-0737.svg)
 
 蓝线表示截至第 38 步的探索，橙线对应第 39–70 步的 32 个观测动作，绿线表示确认候选 4 后到停止的路径。第 70 步发生了两次独立判断。候选 3 的三图复核仍不确定，候选 4 则由第 61 步采集的单图得到确认。轨迹来自仿真位姿，图中标记代表机器人位置。
 
-## 批次与对照
+### 批次与对照
 
 | 批次 | 目标 | 提示词 | 成功 / 回合 |
 | --- | --- | --- | ---: |
@@ -38,9 +48,9 @@ SR 为成功率，SPL 按路径长度加权，SoftSPL 还计入距离改善。�
 
 运行配置为 `Q8-C2-semantic-v2`、seed 100、每回合最多 500 步，采用同步观测和 `linked_choice`。三批记录对应不同源码版本，保留的 180 例所用类别提示词与 v2 一致。验证集曾用于开发，比较中还存在云端模型服务变化等因素，无法据此单独估计编号修改的因果效果。
 
-## 数据字段
+### 数据字段
 
 - 用 `global_episode` 定位第 1–1000 回合，`scene` 和 `episode_id` 给出场景及场景内编号。`batch` 对应汇总文件中的 `batches`，可查运行提交和源码摘要。
 - JSON 中 `success` 在逐例文件为 0 或 1，在汇总文件为成功比例。`spl`、`soft_spl` 均以 0–1 表示。`distance_to_goal` 以米计，`elapsed_seconds` 以秒计。
 - `logical_calls` 为逻辑调用总数，`comparison_calls`、`joint_calls` 是其中的候选比较和同对象联合复核，`joint_images` 为联合复核总图数。`inspection_actions` 为观测动作数，`http_attempts` 为实际 HTTP 尝试数。
-- `paired_comparisons` 内的 `gained`、`lost` 是相对对应版本转为成功和转为失败的全局编号。仓库仅收录评测指标及派生图表。源数据、图像、视频、逐步日志和实机资料均留在本地。
+- `paired_comparisons` 内的 `gained`、`lost` 是相对对应版本转为成功和转为失败的全局编号。仿真部分只收录评测指标及派生图表，原始数据和逐步日志留在本地。

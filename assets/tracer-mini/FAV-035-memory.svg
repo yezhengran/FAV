@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="648" viewBox="0 0 1200 648" role="img" aria-labelledby="title desc">
+  <title id="title">第 035 轮候选物 2 的视觉证据与首轮核验</title>
+  <desc id="desc">156 条单图检测记录来自第 035 轮。第 306 次观测时最佳单图分数 0.6999，跨帧融合分数 0.6745 触发 Qwen 核验。Qwen 给出 0.70，图像证据不足，保留不确定。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path fill="#466275" d="M0 0 10 5 0 10 2.5 5Z"/></marker>
+    <style>
+      text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;fill:#142f40;font-size:21px}
+      .title{font-size:34px;font-weight:bold}
+      .kicker{fill:#057565;font-size:18px;font-weight:bold;letter-spacing:2px}
+      .head{font-size:25px;font-weight:bold}
+      .small{font-size:18px;fill:#466275}
+      .green{fill:#056f61}
+      .blue{fill:#225daa}
+      .orange{fill:#a14c0b}
+      .card{stroke-width:1.5;fill:#fff;stroke:#c9d9e0}
+      .link{fill:none;stroke:#466275;stroke-width:2.5;marker-end:url(#arrow);stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect width="1200" height="648" rx="22" fill="#f5f8fa"/>
+  <text class="kicker" x="42" y="45">FAV   /   03    语义记忆实测</text>
+  <text class="title" x="40" y="96">哪一个分数触发了首轮核验？</text>
+  <text class="small" x="1160" y="91" text-anchor="end">第 035 轮   ·   盆栽   ·   候选物 2</text>
+  <rect x="40" y="130" width="685" height="480" rx="15" class="card"/>
+  <text x="66" y="175" style="font-weight:bold">单图检测分数</text>
+  <path d="M419 169H458" stroke="#a34d0c" stroke-dasharray="7 6" stroke-width="2"/>
+  <text x="469" y="175" class="small orange">单图触发条件  &gt; 0.70</text>
+  <g>
+    <path d="M93 500.0H690" stroke="#cbdce3"/><text x="79" y="506" class="small" text-anchor="end">0.4</text>
+    <path d="M93 440.8H690" stroke="#cbdce3"/><text x="79" y="446.8" class="small" text-anchor="end">0.5</text>
+    <path d="M93 381.6H690" stroke="#cbdce3"/><text x="79" y="387.6" class="small" text-anchor="end">0.6</text>
+    <path d="M93 322.4H690" stroke="#a34d0c" stroke-dasharray="7 6" stroke-width="2"/><text x="79" y="328.4" class="small" text-anchor="end">0.7</text>
+    <path d="M93 263.2H690" stroke="#cbdce3"/><text x="79" y="269.2" class="small" text-anchor="end">0.8</text>
+    <path d="M93 204.0H690" stroke="#cbdce3"/><text x="79" y="210" class="small" text-anchor="end">0.9</text>
+    <text x="132.8" y="535" text-anchor="middle" class="small">01:15</text>
+    <text x="265.5" y="535" text-anchor="middle" class="small">01:25</text>
+    <text x="398.1" y="535" text-anchor="middle" class="small">01:35</text>
+    <text x="530.8" y="535" text-anchor="middle" class="small">01:45</text>
+    <text x="663.5" y="535" text-anchor="middle" class="small">01:55</text>
+  </g>
+  <g fill="#087969" fill-opacity=".76">
+    <circle cx="112.5" cy="347.3" r="4.6"/>
+    <circle cx="116.1" cy="322.5" r="4.6"/>
+    <circle cx="143.1" cy="285.6" r="4.6"/>
+    <circle cx="146.2" cy="296.7" r="4.6"/>
+    <circle cx="149.2" cy="307.3" r="4.6"/>
+    <circle cx="152.8" cy="282.8" r="4.6"/>
+    <circle cx="155.9" cy="319.2" r="4.6"/>
+    <circle cx="159.0" cy="282.5" r="4.6"/>
+    <circle cx="162.5" cy="282.4" r="4.6"/>
+    <circle cx="166.1" cy="287.8" r="4.6"/>
+    <circle cx="169.6" cy="286.1" r="4.6"/>
+    <circle cx="172.7" cy="281.1" r="4.6"/>
+    <circle cx="176.2" cy="261.4" r="4.6"/>
+    <circle cx="179.3" cy="293.9" r="4.6"/>
+    <circle cx="182.9" cy="284.6" r="4.6"/>
+    <circle cx="186.0" cy="290.7" r="4.6"/>
+    <circle cx="189.1" cy="296.5" r="4.6"/>
+    <circle cx="192.2" cy="285.5" r="4.6"/>
+    <circle cx="195.2" cy="307.3" r="4.6"/>
+    <circle cx="198.3" cy="297.6" r="4.6"/>
+    <circle cx="202.3" cy="289.0" r="4.6"/>
+    <circle cx="205.9" cy="287.8" r="4.6"/>
+    <circle cx="209.0" cy="303.4" r="4.6"/>
+    <circle cx="212.1" cy="294.1" r="4.6"/>
+    <circle cx="215.2" cy="278.4" r="4.6"/>
+    <circle cx="218.7" cy="272.6" r="4.6"/>
+    <circle cx="221.8" cy="283.1" r="4.6"/>
+    <circle cx="224.9" cy="275.8" r="4.6"/>
+    <circle cx="228.0" cy="278.4" r="4.6"/>
+    <circle cx="231.5" cy="281.8" r="4.6"/>
+    <circle cx="234.6" cy="277.9" r="4.6"/>
+    <circle cx="238.2" cy="276.9" r="4.6"/>
+    <circle cx="241.2" cy="281.6" r="4.6"/>
+    <circle cx="244.3" cy="288.0" r="4.6"/>
+    <circle cx="247.4" cy="289.0" r="4.6"/>
+    <circle cx="250.5" cy="279.6" r="4.6"/>
+    <circle cx="254.2" cy="279.3" r="4.6"/>
+    <circle cx="260.9" cy="287.8" r="4.6"/>
+    <circle cx="265.1" cy="280.1" r="4.6"/>
+    <circle cx="268.2" cy="277.2" r="4.6"/>
+    <circle cx="271.8" cy="278.4" r="4.6"/>
+    <circle cx="274.9" cy="287.9" r="4.6"/>
+    <circle cx="278.0" cy="270.7" r="4.6"/>
+    <circle cx="281.1" cy="280.0" r="4.6"/>
+    <circle cx="285.0" cy="273.4" r="4.6"/>
+    <circle cx="288.6" cy="266.9" r="4.6"/>
+    <circle cx="291.7" cy="271.9" r="4.6"/>
+    <circle cx="295.7" cy="283.3" r="4.6"/>
+    <circle cx="299.2" cy="280.9" r="4.6"/>
+    <circle cx="302.7" cy="260.2" r="4.6"/>
+    <circle cx="306.3" cy="257.4" r="4.6"/>
+    <circle cx="309.8" cy="261.9" r="4.6"/>
+    <circle cx="313.3" cy="250.6" r="4.6"/>
+    <circle cx="316.9" cy="296.2" r="4.6"/>
+    <circle cx="320.4" cy="250.9" r="4.6"/>
+    <circle cx="324.0" cy="260.7" r="4.6"/>
+    <circle cx="327.5" cy="251.9" r="4.6"/>
+    <circle cx="331.0" cy="273.4" r="4.6"/>
+    <circle cx="334.6" cy="270.3" r="4.6"/>
+    <circle cx="338.1" cy="268.7" r="4.6"/>
+    <circle cx="341.7" cy="263.1" r="4.6"/>
+    <circle cx="344.8" cy="274.2" r="4.6"/>
+    <circle cx="348.7" cy="265.7" r="4.6"/>
+    <circle cx="351.4" cy="258.6" r="4.6"/>
+    <circle cx="354.9" cy="258.3" r="4.6"/>
+    <circle cx="358.0" cy="258.2" r="4.6"/>
+    <circle cx="361.6" cy="286.6" r="4.6"/>
+    <circle cx="364.7" cy="263.8" r="4.6"/>
+    <circle cx="367.3" cy="283.8" r="4.6"/>
+    <circle cx="370.4" cy="263.0" r="4.6"/>
+    <circle cx="373.9" cy="249.4" r="4.6"/>
+    <circle cx="380.3" cy="280.9" r="4.6"/>
+    <circle cx="383.8" cy="296.0" r="4.6"/>
+    <circle cx="386.9" cy="297.5" r="4.6"/>
+    <circle cx="390.5" cy="262.2" r="4.6"/>
+    <circle cx="394.0" cy="281.8" r="4.6"/>
+    <circle cx="397.1" cy="292.5" r="4.6"/>
+    <circle cx="400.2" cy="253.8" r="4.6"/>
+    <circle cx="403.7" cy="258.7" r="4.6"/>
+    <circle cx="406.4" cy="265.2" r="4.6"/>
+    <circle cx="409.5" cy="285.3" r="4.6"/>
+    <circle cx="412.6" cy="278.7" r="4.6"/>
+    <circle cx="416.1" cy="269.4" r="4.6"/>
+    <circle cx="419.7" cy="269.9" r="4.6"/>
+    <circle cx="422.7" cy="282.2" r="4.6"/>
+    <circle cx="425.4" cy="270.8" r="4.6"/>
+    <circle cx="428.9" cy="277.9" r="4.6"/>
+    <circle cx="432.0" cy="288.4" r="4.6"/>
+    <circle cx="435.1" cy="264.0" r="4.6"/>
+    <circle cx="438.7" cy="277.9" r="4.6"/>
+    <circle cx="441.8" cy="272.3" r="4.6"/>
+    <circle cx="445.3" cy="280.2" r="4.6"/>
+    <circle cx="449.0" cy="273.7" r="4.6"/>
+    <circle cx="452.1" cy="274.4" r="4.6"/>
+    <circle cx="455.2" cy="279.2" r="4.6"/>
+    <circle cx="458.3" cy="295.5" r="4.6"/>
+    <circle cx="461.4" cy="297.4" r="4.6"/>
+    <circle cx="464.5" cy="281.3" r="4.6"/>
+    <circle cx="467.6" cy="272.6" r="4.6"/>
+    <circle cx="470.7" cy="294.8" r="4.6"/>
+    <circle cx="473.8" cy="294.9" r="4.6"/>
+    <circle cx="476.9" cy="320.8" r="4.6"/>
+    <circle cx="480.0" cy="352.3" r="4.6"/>
+    <circle cx="483.1" cy="320.7" r="4.6"/>
+    <circle cx="486.1" cy="344.9" r="4.6"/>
+    <circle cx="489.2" cy="313.4" r="4.6"/>
+    <circle cx="492.8" cy="305.2" r="4.6"/>
+    <circle cx="495.9" cy="321.1" r="4.6"/>
+    <circle cx="499.0" cy="408.2" r="4.6"/>
+    <circle cx="502.5" cy="314.0" r="4.6"/>
+    <circle cx="505.6" cy="295.4" r="4.6"/>
+    <circle cx="508.7" cy="493.8" r="4.6"/>
+    <circle cx="511.8" cy="457.7" r="4.6"/>
+    <circle cx="514.5" cy="454.8" r="4.6"/>
+    <circle cx="517.6" cy="489.1" r="4.6"/>
+    <circle cx="521.1" cy="473.2" r="4.6"/>
+    <circle cx="533.0" cy="490.2" r="4.6"/>
+    <circle cx="538.8" cy="472.1" r="4.6"/>
+    <circle cx="541.9" cy="487.9" r="4.6"/>
+    <circle cx="553.8" cy="459.0" r="4.6"/>
+    <circle cx="557.4" cy="413.7" r="4.6"/>
+    <circle cx="563.6" cy="467.2" r="4.6"/>
+    <circle cx="566.7" cy="297.8" r="4.6"/>
+    <circle cx="570.2" cy="275.4" r="4.6"/>
+    <circle cx="573.3" cy="248.4" r="4.6"/>
+    <circle cx="576.4" cy="248.5" r="4.6"/>
+    <circle cx="579.9" cy="255.6" r="4.6"/>
+    <circle cx="583.5" cy="267.8" r="4.6"/>
+    <circle cx="587.0" cy="262.2" r="4.6"/>
+    <circle cx="590.1" cy="270.5" r="4.6"/>
+    <circle cx="593.2" cy="249.8" r="4.6"/>
+    <circle cx="596.3" cy="257.5" r="4.6"/>
+    <circle cx="599.4" cy="262.1" r="4.6"/>
+    <circle cx="602.5" cy="306.7" r="4.6"/>
+    <circle cx="605.6" cy="267.4" r="4.6"/>
+    <circle cx="609.1" cy="268.1" r="4.6"/>
+    <circle cx="612.2" cy="306.7" r="4.6"/>
+    <circle cx="615.3" cy="482.1" r="4.6"/>
+    <circle cx="615.3" cy="485.6" r="4.6"/>
+    <circle cx="618.8" cy="404.2" r="4.6"/>
+    <circle cx="618.8" cy="479.5" r="4.6"/>
+    <circle cx="622.4" cy="431.7" r="4.6"/>
+    <circle cx="625.9" cy="361.2" r="4.6"/>
+    <circle cx="629.5" cy="461.9" r="4.6"/>
+    <circle cx="632.6" cy="478.4" r="4.6"/>
+    <circle cx="636.1" cy="453.8" r="4.6"/>
+    <circle cx="639.2" cy="405.1" r="4.6"/>
+    <circle cx="641.8" cy="470.6" r="4.6"/>
+    <circle cx="644.9" cy="360.9" r="4.6"/>
+    <circle cx="648.5" cy="349.5" r="4.6"/>
+    <circle cx="651.6" cy="416.5" r="4.6"/>
+    <circle cx="654.7" cy="292.6" r="4.6"/>
+    <circle cx="657.8" cy="276.7" r="4.6"/>
+    <circle cx="660.9" cy="299.6" r="4.6"/>
+    <circle cx="664.1" cy="343.3" r="4.6"/>
+    <circle cx="667.6" cy="340.9" r="4.6"/>
+  </g>
+  <circle cx="116.1" cy="322.5" r="10" fill="none" stroke="#225daa" stroke-width="3"/>
+  <path d="M116 310V246H132" stroke="#225daa" stroke-width="2" fill="none"/>
+  <text x="141" y="251" class="small blue" style="font-weight:bold">第 306 次观测</text>
+  <text x="65" y="579" class="small">每个点代表一条图像证据，共 156 条。</text>
+  <text x="690" y="579" class="small" text-anchor="end">三倍速视频时间</text>
+  <text x="766" y="168" class="head">第 306 次观测</text>
+  <text x="766" y="217" class="small">最佳裁剪图　·　Crop</text>
+  <text x="766" y="255" style="font-weight:bold">0.6999　未超过 0.70</text>
+  <rect x="746" y="283" width="414" height="106" rx="12" fill="#dbf1eb"/>
+  <text x="766" y="322" class="small green">跨帧融合　·　盆栽门槛 0.40</text>
+  <text x="766" y="362" class="green" style="font-weight:bold">0.6745　触发 Qwen 核验</text>
+  <text x="766" y="431" class="small">Qwen 目标置信度</text>
+  <text x="766" y="470" style="font-weight:bold">0.70　图像质量不足</text>
+  <path d="M766 501H1158" stroke="#b8cdd7"/>
+  <text x="766" y="543">保留“不确定”状态，继续向</text>
+  <text x="766" y="580">候选物附近可达的前沿移动。</text>
+</svg>

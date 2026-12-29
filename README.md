@@ -2,7 +2,7 @@
   <h1>FAV</h1>
   <p><strong>基于语义记忆与自适应视角观测的目标导航</strong></p>
   <p>ROS 2 Jazzy · Habitat / HM3Dv2 · Tracer Mini / RGB-D</p>
-  <p><a href="docs/OBJECTNAV_DESIGN.zh-CN.md">方法设计</a> · <a href="docs/experiments/2026-12-21-tracer-plant-035.zh-CN.md">实机案例</a> · <a href="#仿真评测">仿真评测</a> · <a href="docker/README.md">环境配置</a></p>
+  <p><a href="docs/OBJECTNAV_DESIGN.zh-CN.md">方法设计</a> · <a href="assets/tracer-mini/README.md">实机演示</a> · <a href="#仿真评测">仿真评测</a> · <a href="docker/README.md">环境配置</a></p>
 </div>
 
 **Tracer Mini 实机** · [目标导航仿真](https://github.com/yezhengran/FAV/tree/objectnav-annular-top5) · [早期核验实验](https://github.com/yezhengran/FAV/tree/objectnav-review-evidence-fix)
@@ -10,6 +10,10 @@
 给机器人一个目标，例如“盆栽”或“桌上的书包”。它从空白地图出发，探索尚未看清的区域，把从不同位置拍到的同一物体关联起来，再选择可达的观测点靠近目标。
 
 FAV 在 [ApexNav](https://github.com/Robotics-STAR-Lab/ApexNav) 的目标中心语义融合与前沿探索基础上，引入**物体级语义记忆、自适应视角观测和大小模型分层协作**。仿真和实机复用目标决策状态机，实机直接使用传感器和底盘反馈，无需运行 Habitat。
+
+[![FAV 第 035 轮实机演示，点击下载三倍速视频](assets/tracer-mini/FAV-035-navigation-preview.png)](https://github.com/yezhengran/FAV/raw/refs/heads/tracer-mini-migration/assets/tracer-mini/FAV-035-navigation-3x.mp4)
+
+[**下载三倍速演示**](https://github.com/yezhengran/FAV/raw/refs/heads/tracer-mini-migration/assets/tracer-mini/FAV-035-navigation-3x.mp4) · 1080p · 1 分 56.53 秒 · [分段索引与停车画面](assets/tracer-mini/README.md) · [占据地图与路线](assets/tracer-mini/FAV-035-occupancy.png)
 
 ## 三项核心设计
 
@@ -25,7 +29,7 @@ FAV 在 [ApexNav](https://github.com/Robotics-STAR-Lab/ApexNav) 的目标中心�
 
 首轮核验只用最佳图。多个物体需要比较时，每个物体各取一张代表图，比较结果只决定优先访问谁，原有类别判断和分数保持不变。
 
-[地图融合](src/planner/plan_env/src/object_map2d.cpp) · [复查触发与候选比较](vlm/choice_review.py) · [Top 5 与决策规则](vlm/annular_review.py)
+[第 035 轮语义记忆实测图](assets/tracer-mini/FAV-035-memory.svg) · [地图融合](src/planner/plan_env/src/object_map2d.cpp) · [复查触发与候选比较](vlm/choice_review.py) · [Top 5 与决策规则](vlm/annular_review.py)
 
 ### 2. 自适应视角观测 · 根据可见性选择下一站
 
@@ -34,23 +38,13 @@ FAV 在 [ApexNav](https://github.com/Robotics-STAR-Lab/ApexNav) 的目标中心�
 3. 常规方案选择 2–3 个视点。若出发前找不到可行方案，可依据最佳图的拍摄位姿改搜一段短弧，必要时只取一个视点。补拍后从更新的 Top 5 里选取 1–5 张图**联合复查**，每个物体最多两次完整类别核验。
 4. **靠近目标**时，实机沿用前沿搜索的路径检查，在目标附近选择可达观测点。规划时检查障碍膨胀区、车身外廓和转向空间，停车时再用近期测距和朝向核对是否到达。
 
+![观测环带、视线检查和备用视点搜索示意](assets/method/adaptive-view.svg)
+
 [成像几何](vlm/framing_review.py) · [视点搜索](src/planner/exploration_manager/include/exploration_manager/active_view.h) · [备用视角](vlm/crop_pose_review.py) · [实机靠近](src/planner/exploration_manager/include/exploration_manager/physical_approach.h)
 
 ### 3. 分层架构 · 小脑连续执行，大脑按需判断
 
-```mermaid
-flowchart TD
-    A["RGB-D 观测"] --> B["本地感知 · 检测、分割与场景匹配"]
-    B --> C["语义记忆 · 物体 ID、位置与 Top 5"]
-    C -->|满足核验条件| D["大脑 · Qwen 类别核验与候选比较"]
-    D -->|置信度与判断| C
-    A --> E["视觉定位与占据建图"]
-    C --> F["ROS 2 规划 · 选前沿、换视角、靠近目标"]
-    E --> F
-    E --> G["小脑 · 路径跟踪、避障与底盘反馈"]
-    F -->|可行路线| G
-    G -->|移动后继续观测| A
-```
+![从 RGB-D 观测到连续控制的分层架构](assets/method/navigation.svg)
 
 **小脑**将本地视觉模型与运动控制分开调度。Grounding DINO 检测候选，MobileSAM 提取掩码，BLIP2 评估场景与文本的匹配程度。建图、规划和底盘控制可以在视觉推理期间继续运行。执行器独立接收 CAN 反馈，检查地图与位姿是否及时更新。
 
@@ -86,7 +80,7 @@ cd FAV
 | 查看实验结果 | [录像、占据地图与规划路线](real_world_test_example/RECORDING.zh-CN.md) · [第 035 轮及三倍速导出方法](docs/experiments/2026-12-21-tracer-plant-035.zh-CN.md) |
 | 开发与复现 | [设计与模块维护](docs/OBJECTNAV_DESIGN.zh-CN.md) · [协作规则](AGENTS.md) · [版本档案](docs/OBJECTNAV_VERSIONS.zh-CN.md) · [历史交接](docs/OBJECTNAV_HANDOFF.zh-CN.md) |
 
-主机项目目录为 `FAV`，已有容器沿用 `/workspace/ApexNav`。实机运动前须完成当轮现场检查和准备确认。云端核验需要本轮图像发送授权与预算。原始录像、地图和凭据留在本地。
+主机项目目录为 `FAV`，已有容器沿用 `/workspace/ApexNav`。实机运动前须完成当轮现场检查和准备确认。云端核验需要本轮图像发送授权与预算。公开演示使用三倍速合成片和导出图片。原始传感器数据、完整地图归档和凭据保留在本地。
 
 ## 仿真评测
 
@@ -100,7 +94,7 @@ HM3Dv2 验证集覆盖 36 个场景、6 类目标。FAV 在统一候选图片编
 
 耗时按每个回合的 `elapsed_seconds` 计算，成功和失败均计入。计时从环境重置前开始，覆盖导航、模型调用和回合末的视频处理，不含进程启动和批次间等待。
 
-[分目标结果与第 737 回合轨迹](assets/README.md) · [1000 回合明细](assets/episodes.md) · [评测配置与版本对照](docs/EXPERIMENT_SUMMARY.zh-CN.md)
+[分目标结果与第 737 回合轨迹](assets/README.md#hm3dv2-验证集) · [1000 回合明细](assets/episodes.md) · [评测配置与版本对照](docs/EXPERIMENT_SUMMARY.zh-CN.md)
 
 <details>
 <summary>展开原生环境安装、数据集准备与 Habitat 运行命令</summary>
@@ -301,6 +295,6 @@ python habitat_vel_control.py
 > In this mode, use RViz's **"2D Goal Pose"** tool to manually trigger autonomous exploration.
 > For the Tracer Mini, follow the [physical navigation guide](real_world_test_example/NAVIGATION_SESSION.zh-CN.md).
 
-For the discrete ObjectNav evaluation, see the [FAV experiment records](assets/README.md).
+For the discrete ObjectNav evaluation, see the [FAV experiment records](assets/README.md#hm3dv2-验证集).
 
 </details>

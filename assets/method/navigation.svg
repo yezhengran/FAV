@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="676" viewBox="0 0 1200 676" role="img" aria-labelledby="title desc">
+  <title id="title">FAV 的语义记忆、按需核验与导航控制</title>
+  <desc id="desc">相机分别向本地感知和建图提供数据。物体记忆按需请求 Qwen 核验。运动规划同时读取记忆和地图，底盘移动后重新观测。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path fill="#466275" d="M0 0 10 5 0 10 2.5 5Z"/></marker>
+    <style>
+      text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;fill:#142f40;font-size:21px}
+      .title{font-size:34px;font-weight:bold}
+      .kicker{fill:#057565;font-size:18px;font-weight:bold;letter-spacing:2px}
+      .head{font-size:25px;font-weight:bold}
+      .small{font-size:18px;fill:#466275}
+      .green{fill:#056f61}
+      .blue{fill:#225daa}
+      .orange{fill:#a14c0b}
+      .card{stroke-width:1.5;fill:#fff;stroke:#c9d9e0}
+      .link{fill:none;stroke:#466275;stroke-width:2.5;marker-end:url(#arrow);stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect width="1200" height="676" rx="22" fill="#f5f8fa"/>
+  <text class="kicker" x="42" y="45">FAV   /   01    系统架构</text>
+  <text class="title" x="40" y="96">从 RGB-D 观测到连续控制</text>
+  <text class="small" x="1160" y="91" text-anchor="end">Tracer Mini   ·   ROS 2   ·   纯视觉导航</text>
+  <g class="card">
+    <rect x="40" y="137" width="302" height="184" rx="14"/>
+    <rect x="423" y="137" width="354" height="184" rx="14" style="fill:#e1f4ef;stroke:#7bbdb1"/>
+    <rect x="858" y="137" width="302" height="184" rx="14" style="fill:#fff3df;stroke:#e7ba79"/>
+    <rect x="40" y="400" width="302" height="147" rx="14"/>
+    <rect x="423" y="400" width="354" height="147" rx="14"/>
+    <rect x="858" y="400" width="302" height="147" rx="14" style="fill:#e8f0fe;stroke:#9ebce4"/>
+  </g>
+  <g class="link">
+    <path d="M191 399V325"/>
+    <path d="M343 229H419"/>
+    <path d="M778 198H854"/>
+    <path d="M857 284H781"/>
+    <path d="M343 476H419"/>
+    <path d="M778 476H854"/>
+    <path d="M600 322V358H1009V396"/>
+    <path d="M1009 548V611H191V551"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="383" y="215" class="small">关联</text>
+    <text x="817" y="183" class="small orange">送审</text>
+    <text x="817" y="269" class="small orange">判断</text>
+    <text x="817" y="347" class="small green">候选位置与状态</text>
+    <text x="382" y="461" class="small">RGB-D</text>
+    <text x="817" y="461" class="small">位姿</text>
+    <text x="817" y="507" class="small">地图</text>
+  </g>
+  <text x="210" y="367" class="small">彩色图</text>
+  <text x="63" y="180" class="head">本地视觉感知</text>
+  <text x="63" y="222">Grounding DINO 检测</text>
+  <text x="63" y="257">MobileSAM 分割</text>
+  <text x="63" y="292">BLIP2 场景匹配</text>
+  <text x="447" y="180" class="head green">物体级语义记忆</text>
+  <text x="447" y="222">按物体 ID 融合多帧置信度</text>
+  <text x="447" y="257">最多保留 5 张高分裁剪图</text>
+  <text x="447" y="292">记录 Qwen 置信度与结论</text>
+  <text x="881" y="180" class="head orange">Qwen 按需核验</text>
+  <text x="881" y="222">结合图像质量判断类别</text>
+  <text x="881" y="257">比较多个候选物</text>
+  <text x="881" y="292">证据不足时保留不确定</text>
+  <text x="63" y="445" class="head">D435i 相机</text>
+  <text x="63" y="486">同步采集彩色图和深度图</text>
+  <text x="63" y="521">移动后从新视角观测</text>
+  <text x="447" y="445" class="head">平面定位与占据建图</text>
+  <text x="447" y="486">匹配关键帧，估计位置和朝向</text>
+  <text x="447" y="521">深度投影更新可通行区域</text>
+  <text x="881" y="445" class="head blue">ROS 2 路径规划</text>
+  <text x="881" y="486">选前沿、换视角或靠近</text>
+  <text x="881" y="521">检查车身外廓和转向空间</text>
+  <rect x="305" y="582" width="590" height="58" rx="29" fill="#142f40"/>
+  <text x="600" y="619" text-anchor="middle" style="fill:white;font-weight:bold">底盘执行　·　路线跟踪、避障与 CAN 速度反馈</text>
+</svg>
