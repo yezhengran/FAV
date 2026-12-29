@@ -58,17 +58,23 @@ flowchart TD
 
 ## HM3Dv2 验证结果
 
-HM3Dv2 验证集评测覆盖 6 类目标。FAV 在 1000 个回合中成功完成 772 个，**成功率 77.20%，平均每回合耗时 67.78 秒**。随机种子为 100，每回合最多 500 步。
+本节引用 `objectnav-annular-top5` 的目标导航基准。[社会导航 P0 实验](docs/experiments/2026-12-29-social-nav-p0.zh-CN.md)单独统计。
 
-| 目标 | 成功数 / 回合数 | SR | SPL | SoftSPL | FP | 平均每回合耗时 |
+FAV 在 HM3Dv2 验证集的 36 个场景中完成 1000 个回合，成功 771 次，**成功率 77.10%，平均每回合耗时 71.60 秒**。评测覆盖 6 类目标，随机种子为 100，每回合最多 500 步。统一候选图片编号时重测了 333 例，其余 667 例沿用原结果。
+
+[1000 回合明细](assets/episodes.md) · [逐回合 JSON](assets/episodes.json) · [场景统计与版本对照](assets/summary.json) · [第 737 回合轨迹](assets/README.md#第-737-回合的床目标)
+
+![FAV 在 HM3Dv2 验证集上的六类导航结果](assets/outcomes.svg)
+
+| 目标 | 成功 / 回合 | SR | SPL | SoftSPL | FP | 平均耗时 (s) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **全部** | 772/1000 | 77.20% | 37.58% | 39.56% | 155 | 67.78 秒 |
-| 床 | 150/165 | 90.91% | 49.65% | 49.01% | 14 | 46.41 秒 |
-| 椅子 | 168/195 | 86.15% | 38.75% | 40.17% | 19 | 51.36 秒 |
-| 沙发 | 151/187 | 80.75% | 40.40% | 41.89% | 25 | 57.96 秒 |
-| 盆栽 | 84/152 | 55.26% | 22.11% | 27.34% | 34 | 92.03 秒 |
-| 马桶 | 135/166 | 81.33% | 43.48% | 44.95% | 27 | 57.08 秒 |
-| 电视 | 84/135 | 62.22% | 27.38% | 31.05% | 36 | 117.08 秒 |
+| **全部** | 771/1000 | 77.10% | 37.53% | 39.54% | 155 | 71.60 |
+| 床 | 150/165 | 90.91% | 49.65% | 49.01% | 14 | 46.41 |
+| 椅子 | 169/195 | 86.67% | 38.66% | 40.08% | 19 | 62.42 |
+| 沙发 | 151/187 | 80.75% | 40.40% | 41.89% | 25 | 57.96 |
+| 马桶 | 135/166 | 81.33% | 43.48% | 44.95% | 27 | 60.99 |
+| 电视 | 84/135 | 62.22% | 27.38% | 31.05% | 36 | 117.08 |
+| 盆栽 | 82/152 | 53.95% | 21.92% | 27.31% | 34 | 98.66 |
 
 SR 表示成功率，SPL 按路径长度加权，SoftSPL 进一步计入未到达时的距离改善。FP 为评测器标记的误报回合数。
 
@@ -81,7 +87,7 @@ SR 表示成功率，SPL 按路径长度加权，SoftSPL 进一步计入未到�
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Q2 同步复查基准 | 757/1000 | 75.70% | 37.55% | 39.84% | 111 | 67.88 秒 |
 | semantic-v1 | 768/1000 | 76.80% | 37.52% | 39.62% | 159 | 67.01 秒 |
-| **FAV** | 772/1000 | 77.20% | 37.58% | 39.56% | 155 | 67.78 秒 |
+| **FAV** | 771/1000 | 77.10% | 37.53% | 39.54% | 155 | 71.60 秒 |
 
 不同批次的模型服务延迟和运行负载会影响耗时。
 
@@ -317,12 +323,6 @@ python habitat_vel_control.py
 > In this mode, use RViz's **"2D Goal Pose"** tool to manually trigger autonomous exploration.
 > For detailed real-world deployment instructions, see the [Real World README](./real_world_test_example/README.md).
 
-<p align="center" style="font-size: 1.0em;">
-  <img src="assets/auto_search.gif" alt="ApexNav trajectory planning in Habitat" width="80%">
-  <br>
-  <em>
-    Upstream ApexNav example of trajectory planning and MPC control in Habitat.
-  </em>
-</p>
+See the [FAV experiment records](assets/README.md) for the discrete ObjectNav evaluation.
 
 </details>

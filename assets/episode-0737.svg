@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="522" viewBox="0 0 1000 522" role="img" aria-labelledby="title desc">
+<title id="title">第 737 回合 · 寻找床</title><desc id="desc">据实际观测位姿绘制。第 38 步初审，第 39 至 70 步进行观测，第 70 步确认候选 4，第 76 步成功。</desc>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, Arial, sans-serif" font-variant-numeric="tabular-nums">
+<rect x="0" y="0" width="1000" height="522" rx="0" fill="#FFFFFF"/>
+<text x="32" y="43" font-size="25" fill="#142F40" font-weight="700" text-anchor="start">第 737 回合  ·  寻找床</text>
+<text x="966" y="43" font-size="18" fill="#057867" font-weight="600" text-anchor="end">76 步   /   5 次核验   /   成功</text>
+<line x1="32" x2="968" y1="66" y2="66" stroke="#DDE6E9" stroke-width="1"/>
+<rect x="32" y="91" width="530" height="389" rx="6" fill="#F2F7F7"/>
+<line x1="72.0" x2="72.0" y1="91" y2="480" stroke="#D6E3E6" stroke-width="1"/>
+<line x1="133.5" x2="133.5" y1="91" y2="480" stroke="#D6E3E6" stroke-width="1"/>
+<line x1="195.0" x2="195.0" y1="91" y2="480" stroke="#D6E3E6" stroke-width="1"/>
+<line x1="256.5" x2="256.5" y1="91" y2="480" stroke="#D6E3E6" stroke-width="1"/>
+<line x1="318.0" x2="318.0" y1="91" y2="480" stroke="#D6E3E6" stroke-width="1"/>
+<line x1="379.5" x2="379.5" y1="91" y2="480" stroke="#D6E3E6" stroke-width="1"/>
+<line x1="441.0" x2="441.0" y1="91" y2="480" stroke="#D6E3E6" stroke-width="1"/>
+<line x1="502.5" x2="502.5" y1="91" y2="480" stroke="#D6E3E6" stroke-width="1"/>
+<line x1="32" x2="562" y1="118.0" y2="118.0" stroke="#D6E3E6" stroke-width="1"/>
+<line x1="32" x2="562" y1="179.5" y2="179.5" stroke="#D6E3E6" stroke-width="1"/>
+<line x1="32" x2="562" y1="241.0" y2="241.0" stroke="#D6E3E6" stroke-width="1"/>
+<line x1="32" x2="562" y1="302.5" y2="302.5" stroke="#D6E3E6" stroke-width="1"/>
+<line x1="32" x2="562" y1="364.0" y2="364.0" stroke="#D6E3E6" stroke-width="1"/>
+<line x1="32" x2="562" y1="425.5" y2="425.5" stroke="#D6E3E6" stroke-width="1"/>
+<polyline points="72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 72.0,118.0 98.63,133.38 125.26,148.75 151.89,164.13 178.52,179.5 178.52,179.5 193.9,206.13 193.9,206.13 220.53,221.51 247.16,236.88 273.79,252.26" stroke="#285A99" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="273.79,252.26 300.42,267.63 327.05,283.01 353.68,298.38 380.31,313.76 406.94,329.13 406.94,329.13 437.69,329.13 468.44,329.13 468.44,329.13 495.07,344.51 521.7,359.88 521.7,359.88 521.7,359.88 521.7,359.88 521.7,359.88 521.7,359.88 506.32,333.25 506.32,333.25 479.69,317.88 479.69,317.88 479.69,317.88 479.69,317.88 479.69,317.88 479.69,317.88 479.69,317.88 479.69,317.88 448.94,317.88 448.94,317.88 422.31,333.25 422.31,333.25 422.31,333.25 422.31,333.25" stroke="#BE5222" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="422.31,333.25 437.69,359.88 453.06,386.51 468.44,413.14 468.44,413.14 468.44,443.89 468.44,443.89" stroke="#057867" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="72.0" cy="118.0" r="10" fill="#FFFFFF"/>
+<circle cx="72.0" cy="118.0" r="7" fill="#285A99"/>
+<text x="94" y="125" font-size="17" fill="#285A99" font-weight="700" text-anchor="start">起点</text>
+<circle cx="273.79" cy="252.26" r="10" fill="#FFFFFF"/>
+<circle cx="273.79" cy="252.26" r="7" fill="#285A99"/>
+<text x="247" y="217" font-size="17" fill="#285A99" font-weight="700" text-anchor="start">38</text>
+<circle cx="521.7" cy="359.88" r="10" fill="#FFFFFF"/>
+<circle cx="521.7" cy="359.88" r="7" fill="#BE5222"/>
+<text x="512" y="404" font-size="17" fill="#BE5222" font-weight="700" text-anchor="start">49</text>
+<circle cx="422.31" cy="333.25" r="10" fill="#FFFFFF"/>
+<circle cx="422.31" cy="333.25" r="7" fill="#BE5222"/>
+<text x="365" y="354" font-size="17" fill="#BE5222" font-weight="700" text-anchor="start">70</text>
+<circle cx="468.44" cy="443.89" r="10" fill="#FFFFFF"/>
+<circle cx="468.44" cy="443.89" r="7" fill="#057867"/>
+<text x="406" y="450" font-size="17" fill="#057867" font-weight="700" text-anchor="start">终点</text>
+<line x1="55" x2="178" y1="454" y2="454" stroke="#142F40" stroke-width="2"/>
+<line x1="55" x2="55" y1="448" y2="460" stroke="#142F40" stroke-width="2"/>
+<line x1="178" x2="178" y1="448" y2="460" stroke="#142F40" stroke-width="2"/>
+<text x="116" y="440" font-size="15" fill="#142F40" font-weight="500" text-anchor="middle">1 m</text>
+<text x="33" y="507" font-size="15" fill="#456174" font-weight="400" text-anchor="start">相对起点的水平轨迹，原地转向的坐标会重合。</text>
+<line x1="614" x2="614" y1="134" y2="200" stroke="#D2DFE3" stroke-width="2"/>
+<circle cx="614" cy="116" r="18" fill="#285A99"/>
+<text x="614" y="122" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">38</text>
+<text x="650" y="122" font-size="19" fill="#142F40" font-weight="700" text-anchor="start">首次核验</text>
+<text x="650" y="152" font-size="16" fill="#456174" font-weight="400" text-anchor="start">候选 1 的单图证据不足。</text>
+<line x1="614" x2="614" y1="236" y2="302" stroke="#D2DFE3" stroke-width="2"/>
+<circle cx="614" cy="218" r="18" fill="#BE5222"/>
+<text x="614" y="224" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">49</text>
+<text x="650" y="224" font-size="19" fill="#142F40" font-weight="700" text-anchor="start">两个候选进入初审</text>
+<text x="650" y="254" font-size="16" fill="#456174" font-weight="400" text-anchor="start">候选 2 和 3 的初审均不确定。</text>
+<line x1="614" x2="614" y1="338" y2="404" stroke="#D2DFE3" stroke-width="2"/>
+<circle cx="614" cy="320" r="18" fill="#BE5222"/>
+<text x="614" y="326" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">70</text>
+<text x="650" y="326" font-size="19" fill="#142F40" font-weight="700" text-anchor="start">确认候选 4</text>
+<text x="650" y="356" font-size="16" fill="#456174" font-weight="400" text-anchor="start">候选 3 联合三图仍不确定。</text>
+<text x="650" y="381" font-size="16" fill="#456174" font-weight="400" text-anchor="start">同一步的单图核验确认候选 4。</text>
+<circle cx="614" cy="436" r="18" fill="#057867"/>
+<text x="614" y="442" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">76</text>
+<text x="650" y="442" font-size="19" fill="#142F40" font-weight="700" text-anchor="start">靠近并停止</text>
+<text x="650" y="472" font-size="16" fill="#456174" font-weight="400" text-anchor="start">结束时任务距离为 0.052 米。</text>
+</g>
+</svg>
