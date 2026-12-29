@@ -6,7 +6,7 @@
 
 [Tracer Mini 实机](https://github.com/yezhengran/FAV/tree/tracer-mini-migration) · [目标导航仿真](https://github.com/yezhengran/FAV/tree/objectnav-annular-top5) · **早期核验实验**
 
-本分支保存 FAV 早期的候选物核验实现与配对实验。完整方法与[1000 回合验证结果](https://github.com/yezhengran/FAV/blob/objectnav-annular-top5/README.md#hm3dv2-验证结果)见仿真主分支，FAV 成功率为 **77.20%**，平均每回合耗时 **67.78 秒**。
+本分支保存 FAV 早期的候选物核验实现与 50 回合配对实验。仿真主分支 `objectnav-annular-top5` 的[1000 回合整合记录](assets/README.md)也收录在这里，供查阅。该基准成功 771 次，成功率 **77.10%**，平均每回合耗时 **71.60 秒**。
 
 ## 研究问题
 
@@ -243,12 +243,6 @@ python habitat_vel_control.py
 > In this mode, use RViz's **"2D Goal Pose"** tool to manually trigger autonomous exploration.
 > For detailed real-world deployment instructions, see the [Real World README](./real_world_test_example/README.md).
 
-<p align="center" style="font-size: 1.0em;">
-  <img src="assets/auto_search.gif" alt="ApexNav trajectory planning in Habitat" width="80%">
-  <br>
-  <em>
-    Upstream ApexNav example of trajectory planning and MPC control in Habitat.
-  </em>
-</p>
+See the [FAV experiment records](assets/README.md) for the discrete ObjectNav evaluation.
 
 </details>

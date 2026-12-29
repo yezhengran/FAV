@@ -69,23 +69,9 @@ python ./real_world_test_example/real_world_test_habitat.py
 
 Use RViz's *<strong>"2D Pose Estimate"</strong>* tool to set a target pose for direct navigation.
 
-<p align="center" style="font-size: 1.0em;">
-  <a href="">
-    <img src="../assets/point2point.gif" alt="apexnav_demo1" width="80%">
-  </a>
-  <br>
-</p>
-
 ### Autonomous Exploration
 
 Use RViz's *<strong>"2D Goal Pose"</strong>* tool to start autonomous exploration.
-
-<p align="center" style="font-size: 1.0em;">
-  <a href="">
-    <img src="../assets/auto_search.gif" alt="apexnav_demo2" width="80%">
-  </a>
-  <br>
-</p>
 
 ### Object Goal Navigation
 
@@ -93,12 +79,6 @@ Set a target object for the robot to find and navigate to:
 ```bash
 ros2 topic pub /detector/label std_msgs/msg/String "data: 'chair'" --once
 ```
-
-<p align="center" style="font-size: 1.0em;">
-  <a href="">
-    <img src="../assets/rviz_show.jpg" alt="rviz_visualization" width="80%">
-  </a>
-</p>
 
 ## Acknowledgment
 
