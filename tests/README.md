@@ -1,12 +1,18 @@
 # ApexNav 测试入口
 
-测试集中在本目录，运行算法留在`vlm/`、`habitat2ros/`和`src/`。项目架构见[设计说明](../docs/OBJECTNAV_DESIGN.zh-CN.md)。
+测试集中在本目录，运行算法留在`vlm/`、`habitat2ros/`、`src/`和`basic_utils/social_nav/`。项目架构见[设计说明](../docs/OBJECTNAV_DESIGN.zh-CN.md)。
+
+## P0 低速过道仿真
+
+在仿真分支项目根目录运行 `python3 -B -m unittest -v tests.unit.test_social_nav`。
+仅使用 Python 标准库，无需容器、GPU、ROS、设备或模型。用 `python3 -B -m basic_utils.social_nav --output outputs/p0-replay`
+生成独立的配对轨迹和指标。参数、统计口径及失败例见 [P0 实验记录](../docs/experiments/2026-12-29-social-nav-p0.zh-CN.md)。
 
 ## 分组
 
 | 分组 | 文件数 | 覆盖 | 运行影响 |
 | --- | ---: | --- | --- |
-| `unit/` | 16 | Qwen严格响应/费用/重试、prompt兼容、对象来源、复查/观测/比较状态、离线审计、批处理与有界恢复 | API使用mock或本机loopback；预算、模拟输出在临时目录；不加载模型或执行导航 |
+| `unit/` | 17 | 低速过道配对仿真、Qwen严格响应/费用/重试、prompt兼容、对象来源、复查/观测/比较状态、离线审计、批处理与有界恢复 | API使用mock或本机loopback；预算、模拟输出在临时目录；不加载模型或执行导航 |
 | `cpp/` | 4 | 主/环带/备用观测几何、观测顺序、排序与候选池 | 临时编译纯逻辑断言，不替换安装或构建overlay |
 | `integration/` | 3 | 真实ROS节点参数/消息、mapper同步回执、Habitat相机动作兼容 | 要求无活动评测；短时启动规划器并清理，不启动模型或正式导航 |
 | `fixtures/` | 1 | legacy/v1的48组提示词哈希 | 兼容基准，不能为让新测试通过而更新旧哈希 |
