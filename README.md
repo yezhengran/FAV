@@ -90,15 +90,19 @@ cd FAV
 
 ## 仿真评测
 
-HM3Dv2 验证集评测覆盖 6 类目标。FAV 在 1000 个回合中成功完成 772 个，**成功率 77.20%，平均每回合耗时 67.78 秒**。
+下表引用 `objectnav-annular-top5` 的目标导航仿真基准。社会导航与 Tracer Mini 实机实验单独统计。
+
+HM3Dv2 验证集覆盖 36 个场景、6 类目标。FAV 在统一候选图片编号后的 1000 个回合中成功 771 次，**成功率 77.10%**。其中 333 例采用编号更新后的重测结果，667 例沿用已有记录。
+
+![FAV 在 HM3Dv2 验证集上的六类导航结果](assets/outcomes.svg)
 
 | 方法 | 成功数 / 回合数 | SR | SPL | SoftSPL | FP | 平均每回合耗时 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **FAV** | 772/1000 | 77.20% | 37.58% | 39.56% | 155 | 67.78 秒 |
+| **FAV** | 771/1000 | 77.10% | 37.53% | 39.54% | 155 | 71.60 秒 |
 
-耗时按每个回合（episode）的 `elapsed_seconds` 计算。总体均值包含全部 1000 个回合，成功和失败均计入。计时从环境重置前开始，覆盖导航、模型调用和回合末的视频处理，不含进程启动和批次间等待。
+耗时按每个回合的 `elapsed_seconds` 计算，成功和失败均计入。计时从环境重置前开始，覆盖导航、模型调用和回合末的视频处理，不含进程启动和批次间等待。
 
-[分目标结果与版本对照](https://github.com/yezhengran/FAV/blob/objectnav-annular-top5/README.md#hm3dv2-验证结果) · [评测配置与记录](docs/EXPERIMENT_SUMMARY.zh-CN.md)
+[分目标结果与第 737 回合轨迹](assets/README.md) · [1000 回合明细](assets/episodes.md) · [评测配置与版本对照](docs/EXPERIMENT_SUMMARY.zh-CN.md)
 
 <details>
 <summary>展开原生环境安装、数据集准备与 Habitat 运行命令</summary>
@@ -299,12 +303,6 @@ python habitat_vel_control.py
 > In this mode, use RViz's **"2D Goal Pose"** tool to manually trigger autonomous exploration.
 > For the Tracer Mini, follow the [physical navigation guide](real_world_test_example/NAVIGATION_SESSION.zh-CN.md).
 
-<p align="center" style="font-size: 1.0em;">
-  <img src="assets/auto_search.gif" alt="ApexNav trajectory planning in Habitat" width="80%">
-  <br>
-  <em>
-    Trajectory Planning and MPC Control in Real-world Deployment Example in Habitat Simulator.
-  </em>
-</p>
+For the discrete ObjectNav evaluation, see the [FAV experiment records](assets/README.md).
 
 </details>
